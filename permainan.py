@@ -41,7 +41,7 @@ def main_game(level):
 
             if jawaban == kata:
                 skor += level["poin"]
-                print(f"Benar! +{level['poin']} poin")
+                print(f"Benar! +{level['poin']} poin (Total: {skor})")
                 break
 
             sisa -= 1
