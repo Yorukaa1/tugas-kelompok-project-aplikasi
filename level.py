@@ -2,7 +2,7 @@ from kata import LEVEL
 
 
 def pilih_level():
-    ""Menampilkan menu dan mengembalikan data level, atau None jika keluar.""
+    """Menampilkan menu dan mengembalikan data level, atau None jika keluar."""
     print("\nPilih tingkat kesulitan:")
     for nomor, level in LEVEL.items():
         info = "ada petunjuk" if level["petunjuk"] else "tanpa petunjuk"
