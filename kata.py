@@ -13,6 +13,7 @@ LEVEL = {
             ("susu", "Minuman berwarna putih"),
             ("topi", "Dipakai di kepala"),
             ("kuda", "Hewan yang bisa ditunggangi"),
+            ("sapu", "Dipakai untuk membersihkan lantai"),
         ],
     },
     "2": {
