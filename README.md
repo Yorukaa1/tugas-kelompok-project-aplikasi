@@ -1,6 +1,6 @@
 # Game Tebak Kata
 
-Program Tebak Kata adalah permainan berbasis terminal yang meminta pemain menyusun huruf acak menjadi kata yang benar. Setiap permainan berisi 5 soal, dan pemain dapat bermain lagi setelah menyelesaikannya.
+Program Tebak Kata adalah permainan yang meminta pemain menyusun huruf acak menjadi kata yang benar. Program dapat dimainkan melalui terminal atau tampilan jendela (GUI). Setiap permainan berisi 5 soal.
 
 ## Tingkat Kesulitan
 
@@ -13,23 +13,42 @@ Program Tebak Kata adalah permainan berbasis terminal yang meminta pemain menyus
 
 ## Cara Menjalankan
 
-1. Pastikan Python dan Git sudah terpasang.
-2. Buka terminal, lalu jalankan:
+Pastikan Python dan Git sudah terpasang. Buka terminal, lalu jalankan:
 
 ```
 git clone https://github.com/Yorukaa1/tugas-kelompok-project-aplikasi.git
 cd tugas-kelompok-project-aplikasi
+```
+
+### Versi Terminal
+
+```
 python menu.py
 ```
 
-3. Pilih level 1-4, atau 0 untuk keluar.
-4. Ketik jawaban, lalu tekan Enter. Ketik `keluar` saat menjawab untuk menghentikan permainan.
+1. Pilih level 1-4, atau 0 untuk keluar.
+2. Ketik jawaban, lalu tekan Enter. Ketik `keluar` saat menjawab untuk menghentikan permainan.
+3. Pilih `y` untuk main lagi atau `n` untuk selesai.
+
+### Versi Tampilan Jendela (GUI)
+
+```
+python gui.py
+```
+
+1. Klik tombol tingkat kesulitan.
+2. Ketik jawaban, lalu tekan Enter atau klik **Jawab**.
+3. Klik **Lanjut** untuk melanjutkan.
+4. Klik **Kembali ke Menu** untuk menghentikan permainan.
+
+Versi GUI memakai Tkinter, yaitu modul tampilan Python.
 
 ## Struktur File
 
 | File | Fungsi |
 |---|---|
-| `menu.py` | Program utama dan pilihan main lagi |
-| `level.py` | Menu tingkat kesulitan |
-| `permainan.py` | Alur permainan dan skor |
+| `menu.py` | Program utama versi terminal |
+| `gui.py` | Program versi tampilan jendela |
+| `level.py` | Menu tingkat kesulitan versi terminal |
+| `permainan.py` | Alur permainan, skor, dan pengacakan kata |
 | `kata.py` | Daftar kata, petunjuk, dan pengaturan level |
