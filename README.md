@@ -77,3 +77,40 @@ python menu.py
 1. Pilih level 1-4, atau 0 untuk keluar.
 2. Ketik jawaban, lalu tekan Enter. Ketik `keluar` saat menjawab untuk menghentikan permainan.
 3. Pilih `y` untuk main lagi atau `n` untuk selesai.
+## Dokumentasi Teknis
+
+### Struktur File
+
+| File           | Fungsi                                            |
+| -------------- | ------------------------------------------------- |
+| `gui.py`       | Program versi GUI                                 |
+| `menu.py`      | Program utama versi terminal                      |
+| `level.py`     | Menu tingkat kesulitan versi terminal             |
+| `permainan.py` | Alur permainan versi terminal dan pengacakan kata |
+| `kata.py`      | Daftar kata, petunjuk, dan pengaturan level       |
+
+### Flowchart Alur Permainan
+
+```mermaid
+flowchart TD
+    A([Mulai]) --> B["Pilih tingkat kesulitan<br/>Easy / Medium / Hard / Very Hard"]
+    B --> C{"Keluar?<br/>pilih 0 di terminal"}
+    C -- Ya --> Z([Selesai])
+    C -- Tidak --> D["Ambil 5 soal dari kata.py<br/>dan acak susunan huruf"]
+    D --> E["Tampilkan huruf acak<br/>dan petunjuk, kecuali Very Hard"]
+    E --> F[Pemain mengetik jawaban]
+    F --> G{"Ketik keluar<br/>atau klik Menu?"}
+    G -- Ya --> Z
+    G -- Tidak --> H{Jawaban benar?}
+    H -- Ya --> I[Skor bertambah sesuai level]
+    H -- Tidak --> J[Kesempatan berkurang]
+    J --> K{Kesempatan masih ada?}
+    K -- Ya --> F
+    K -- Tidak --> L
+    I --> L{Masih ada soal berikutnya?}
+    L -- Ya --> E
+    L -- Tidak --> M[Tampilkan skor akhir]
+    M --> N{Main lagi?}
+    N -- Ya --> B
+    N -- Tidak --> Z
+```
