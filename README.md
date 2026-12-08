@@ -114,3 +114,21 @@ flowchart TD
     N -- Ya --> B
     N -- Tidak --> Z
 ```
+### Penjelasan Flowchart
+
+1. **Pilih tingkat kesulitan.** Pemain memilih Easy, Medium, Hard, atau Very Hard. Level menentukan jumlah kesempatan, poin per soal, dan ada tidaknya petunjuk (data level ada di `kata.py`). Di terminal, pemain juga bisa memilih 0 untuk keluar.
+2. **Siapkan soal.** Program mengambil 5 kata dari `kata.py`, lalu mengacak urutan huruf setiap kata (`permainan.py`).
+3. **Tampilkan soal.** Huruf acak ditampilkan. Petunjuk ditampilkan pada level Easy, Medium, dan Hard, tetapi tidak pada Very Hard.
+4. **Pemain menjawab.** Pemain mengetik jawaban. Pemain dapat menghentikan permainan kapan saja dengan mengetik `keluar` (terminal) atau klik **Menu** (GUI).
+5. **Periksa jawaban.** Jika benar, skor bertambah sesuai poin level. Jika salah, kesempatan berkurang dan pemain boleh mencoba lagi selama kesempatan masih ada.
+6. **Soal berikutnya.** Setelah soal selesai (dijawab benar atau kesempatan habis), program lanjut ke soal berikutnya sampai ke-5 soal selesai.
+7. **Hasil dan main lagi.** Setelah soal ke-5, program menampilkan skor akhir. Pemain memilih main lagi (kembali ke pilih level) atau selesai.
+
+## Daftar Kontributor
+
+| No | Nama Lengkap                  | NIM          | GitHub                                                                   | Keterangan                          |
+| -- | ----------------------------- | ------------ | ------------------------------------------------------------------------ | ----------------------------------- |
+| 1  | Louis Febrian Samuel Malado   | 260211060075 | [Yorukaa1](https://github.com/Yorukaa1)                                  | Project Maintainer; membuat menu    |
+| 2  | Michael Rotua Silalahi        | 260211060038 | [michaelrotuasilalahi](https://github.com/michaelrotuasilalahi)          | Contributor; daftar kata dan GUI    |
+| 3  | Christo Evan Renata Bawekes   | 260211060021 | [stonneweallchristto-wq](https://github.com/stonneweallchristto-wq)      | Contributor; fitur permainan        |
+| 4  | Alexander Christiano Lumatauw | 260211060002 | [alexanderlumatauw-droid](https://github.com/alexanderlumatauw-droid)    | Contributor; fitur level            |
