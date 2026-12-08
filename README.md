@@ -30,3 +30,50 @@ Fungsi program adalah melatih kosakata dan ketelitian pemain dalam bentuk permai
 | Hard      | 3                   | 30            | 150           | Ada       |
 | Very Hard | 2                   | 50            | 250           | Tidak ada |
 
+## Panduan Instalasi
+
+**Kebutuhan:**
+
+- Python 3 (sudah termasuk Tkinter pada instalasi standar; Tkinter dipakai untuk versi GUI)
+- Git
+
+Program tidak memerlukan library tambahan, jadi tidak ada perintah `pip install`.
+
+**Langkah instalasi:**
+
+1. Buka terminal.
+2. Salin (clone) repositori:
+
+   ```
+   git clone https://github.com/Yorukaa1/tugas-kelompok-project-aplikasi.git
+   ```
+
+3. Masuk ke folder proyek:
+
+   ```
+   cd tugas-kelompok-project-aplikasi
+   ```
+
+## Panduan Menjalankan
+
+### Versi GUI
+
+```
+python gui.py
+```
+
+1. Klik tingkat kesulitan.
+2. Susun huruf acak, lalu ketik jawaban.
+3. Tekan **Enter** atau klik **Jawab**.
+4. Klik **Lanjut** untuk ke soal berikutnya, atau **Lihat Hasil** pada soal terakhir.
+5. Klik **Menu** untuk menghentikan permainan.
+
+### Versi Terminal
+
+```
+python menu.py
+```
+
+1. Pilih level 1-4, atau 0 untuk keluar.
+2. Ketik jawaban, lalu tekan Enter. Ketik `keluar` saat menjawab untuk menghentikan permainan.
+3. Pilih `y` untuk main lagi atau `n` untuk selesai.
